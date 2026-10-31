@@ -13,7 +13,7 @@ Loop တွေကို အဆင့် 4 ဆင့် သတ်မှတ်လ�
 * Step တခုချင်းစီမှာ ဘာတွေလုပ်ခဲ့တယ် ဘာတွေဖြစ်ခဲ့တယ်ဆိုတာပေါ်မူတည်ပြီး သူ့ကိုယ်သူ ပြန် update လုပ်သွားမယ့် loop = **Hill Climbing/ Learning Loop**
 
 ## Agent Loop 
-[Illustration](https://app.diagrams.net/?splash=0#G1394HI3BelYY4MvQYLNGWRc7b2no6WfYe#%7B%22pageId%22%3A%22bZSIpE7inyP3tvUjdNE-%22%7D)
+<img src="images/1-agent-loop.svg" alt="Agent loop" width="500">
 
 1. Model ကနေ tool တွေကို call မယ်။ 
 2. tool ကနေ result တွေကို model ဆီ ပြန်ပေးမယ်။ 
